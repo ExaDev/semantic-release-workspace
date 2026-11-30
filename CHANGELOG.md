@@ -1,3 +1,9 @@
+## [3.4.12](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.11...v3.4.12) (2026-11-30)
+
+### Continuous Integration
+
+* gate Dependabot auto-merge on the pull request author ([c711a87](https://github.com/ExaDev/semantic-release-workspace/commit/c711a875504647b853c849800d11f19605e51853))
+
 ## [3.4.11](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.10...v3.4.11) (2026-11-30)
 
 ### Build System
