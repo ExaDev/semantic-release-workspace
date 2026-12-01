@@ -1,3 +1,9 @@
+## [3.4.13](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.12...v3.4.13) (2026-12-01)
+
+### Build System
+
+* **deps-dev:** bump typescript-eslint from 8.73.0 to 8.74.0 ([31bacc7](https://github.com/ExaDev/semantic-release-workspace/commit/31bacc78e3058915f570fad318e2c67be151f6e6))
+
 ## [3.4.12](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.11...v3.4.12) (2026-11-30)
 
 ### Continuous Integration
