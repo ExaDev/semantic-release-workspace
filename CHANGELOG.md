@@ -1,3 +1,9 @@
+## [3.4.14](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.13...v3.4.14) (2026-12-02)
+
+### Build System
+
+* **deps-dev:** bump @types/node from 26.6.6 to 26.6.7 ([abafd73](https://github.com/ExaDev/semantic-release-workspace/commit/abafd73fe4185433eaebd953f44680c4d2962d04))
+
 ## [3.4.13](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.12...v3.4.13) (2026-12-01)
 
 ### Build System
