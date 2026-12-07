@@ -1,3 +1,9 @@
+## [3.4.16](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.15...v3.4.16) (2026-12-07)
+
+### Build System
+
+* **deps-dev:** bump eslint from 10.15.0 to 10.16.0 ([253a978](https://github.com/ExaDev/semantic-release-workspace/commit/253a978b59c76cd8760fd0a273deb2eac654c82e))
+
 ## [3.4.15](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.14...v3.4.15) (2026-12-03)
 
 ### Build System
