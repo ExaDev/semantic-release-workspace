@@ -1,3 +1,9 @@
+## [3.4.17](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.16...v3.4.17) (2026-12-08)
+
+### Build System
+
+* **deps-dev:** bump @commitlint/config-conventional ([de5c2e0](https://github.com/ExaDev/semantic-release-workspace/commit/de5c2e05ae01470aaab36471d6698fc1d0dfe746))
+
 ## [3.4.16](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.15...v3.4.16) (2026-12-07)
 
 ### Build System
