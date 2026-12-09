@@ -1,3 +1,9 @@
+## [3.4.18](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.17...v3.4.18) (2026-12-09)
+
+### Build System
+
+* **deps-dev:** bump lint-staged from 17.6.2 to 17.6.3 ([8cf52d4](https://github.com/ExaDev/semantic-release-workspace/commit/8cf52d493927a065e75c8edbd96afc2cb183c391))
+
 ## [3.4.17](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.16...v3.4.17) (2026-12-08)
 
 ### Build System
