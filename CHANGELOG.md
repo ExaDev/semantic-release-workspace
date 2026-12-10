@@ -1,3 +1,9 @@
+## [3.4.19](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.18...v3.4.19) (2026-12-10)
+
+### Build System
+
+* **deps-dev:** bump tsdown from 0.23.7 to 0.23.8 ([fdab4ba](https://github.com/ExaDev/semantic-release-workspace/commit/fdab4bab1bdf295237c5a098fa403c88e021e309))
+
 ## [3.4.18](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.17...v3.4.18) (2026-12-09)
 
 ### Build System
