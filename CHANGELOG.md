@@ -1,3 +1,9 @@
+## [3.4.20](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.19...v3.4.20) (2026-12-11)
+
+### Build System
+
+* **deps-dev:** bump globals from 17.14.0 to 17.15.0 ([25b3900](https://github.com/ExaDev/semantic-release-workspace/commit/25b3900feb992ac585f373414d9b6b8e614d12bb))
+
 ## [3.4.19](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.18...v3.4.19) (2026-12-10)
 
 ### Build System
