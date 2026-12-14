@@ -1,3 +1,9 @@
+## [3.4.21](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.20...v3.4.21) (2026-12-14)
+
+### Build System
+
+* **deps-dev:** bump turbo from 2.11.13 to 2.11.14 ([11d3037](https://github.com/ExaDev/semantic-release-workspace/commit/11d3037301d7db7bb422d0c0f768efa2a8940288))
+
 ## [3.4.20](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.19...v3.4.20) (2026-12-11)
 
 ### Build System
