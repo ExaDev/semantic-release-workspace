@@ -1,3 +1,9 @@
+## [3.4.23](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.22...v3.4.23) (2026-12-16)
+
+### Build System
+
+* **deps-dev:** bump @commitlint/cli from 21.2.4 to 21.3.0 ([d332182](https://github.com/ExaDev/semantic-release-workspace/commit/d332182df75bdcc118dfc0805927f9d79ab59c84))
+
 ## [3.4.22](https://github.com/ExaDev/semantic-release-workspace/compare/v3.4.21...v3.4.22) (2026-12-15)
 
 ### Build System
